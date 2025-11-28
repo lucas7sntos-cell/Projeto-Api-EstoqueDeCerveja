@@ -33,6 +33,7 @@ public class BeerService {
         Beer foundBeer = beerRepository.findByName(name)
                 .orElseThrow(() -> new BeerNotFoundException(name));
         return beerMapper.toDTO(foundBeer);
+        xesquedele
     }
 
     public List<BeerDTO> listAll() {
